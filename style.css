@@ -1,0 +1,103 @@
+/* 🔹 Estilo base */
+body {
+    font-family: Arial, sans-serif; /* Fuente principal */
+    margin: 0;
+    background-color: #0d1b2a; /* 🎨 Fondo azul oscuro */
+    color: #e0e1dd; /* 🎨 Texto en gris claro para contraste */
+}
+
+/* 🔹 Encabezado */
+header {
+    text-align: center;
+    padding: 2rem;
+    background: #1b263b; /* 🎨 Azul intermedio más claro que el fondo */
+    color: #e0e1dd; /* 🎨 Texto claro */
+}
+
+/* 🔹 Logo horizontal */
+.logo-horizontal {
+    width: 800px;       /* 🔹 Ajusta el ancho del logo en la página */
+    height: auto;       /* 🔹 Mantiene proporción */
+    display: block;     /* 🔹 Se comporta como bloque */
+    margin: 0 auto;     /* 🔹 Centra el logo horizontalmente */
+    padding: 10px 0;    /* 🔹 Espacio arriba y abajo */
+}
+
+/* 🔹 Estilo para las portadas */
+.cover {
+    width: 100%;              /* Se ajusta al ancho de la tarjeta */
+    max-width: 200px;         /* Máximo tamaño para que no se vea gigante */
+    height: auto;             /* Mantiene proporción */
+    border-radius: 8px;       /* Bordes redondeados */
+    display: block;
+    margin: 0 auto 10px auto; /* Centrada con espacio abajo */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Sombra elegante */
+}
+
+
+
+/* 🔹 Barra de búsqueda */
+.buscador {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0;
+}
+.buscador input {
+    width: 50%;
+    padding: 0.8rem;
+    border: 1px solid #415a77; /* 🎨 Borde azul grisáceo */
+    border-radius: 8px;
+    background: #1b263b; /* 🎨 Fondo oscuro para input */
+    color: #e0e1dd; /* 🎨 Texto claro dentro del input */
+}
+
+/* 🔹 Contenedor de libros */
+.contenedor-libros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+/* 🔹 Tarjeta de libro */
+.libro {
+    background: #1b263b; /* 🎨 Azul intermedio para destacar sobre el fondo */
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.4); /* 🎨 Sombra más fuerte por el fondo oscuro */
+    text-align: center;
+    transition: transform 0.2s;
+}
+.libro:hover {
+    transform: scale(1.05);
+}
+.libro h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #e0e1dd; /* 🎨 Texto claro */
+}
+.libro p {
+    font-size: 0.9rem;
+    color: #a9bcd0; /* 🎨 Gris azulado para subtítulos */
+}
+.libro a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.6rem 1.2rem;
+    background: #007bff; /* 🎨 Azul brillante para resaltar botones */
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.libro a:hover {
+    background: #0056b3; /* 🎨 Azul más oscuro en hover */
+}
+
+/* 🔹 Pie de página */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #1b263b; /* 🎨 Consistencia con encabezado */
+    color: #e0e1dd; /* 🎨 Texto claro */
+    font-size: 0.9rem;
+}

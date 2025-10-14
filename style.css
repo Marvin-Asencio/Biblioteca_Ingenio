@@ -1,103 +1,312 @@
 /* 🔹 Estilo base */
 body {
-    font-family: Arial, sans-serif; /* Fuente principal */
+    font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #0d1b2a; /* 🎨 Fondo azul oscuro */
-    color: #e0e1dd; /* 🎨 Texto en gris claro para contraste */
+    background-color: #0d1b2a; /* Fondo azul oscuro */
+    color: #e0e1dd;
+    line-height: 1.7; 
+    font-size: 1.05rem; 
 }
 
-/* 🔹 Encabezado */
+/* Encabezado */
 header {
     text-align: center;
-    padding: 2rem;
-    background: #1b263b; /* 🎨 Azul intermedio más claro que el fondo */
-    color: #e0e1dd; /* 🎨 Texto claro */
+    padding: 3.5rem 1rem; 
+    background: #1b263b;
+    color: #e0e1dd;
 }
 
-/* 🔹 Logo horizontal */
+/* Eslogan */
+header p {
+    font-size: 1.5rem; 
+    font-weight: 500; 
+    margin-top: 1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Logo horizontal */
 .logo-horizontal {
-    width: 800px;       /* 🔹 Ajusta el ancho del logo en la página */
-    height: auto;       /* 🔹 Mantiene proporción */
-    display: block;     /* 🔹 Se comporta como bloque */
-    margin: 0 auto;     /* 🔹 Centra el logo horizontalmente */
-    padding: 10px 0;    /* 🔹 Espacio arriba y abajo */
-}
-
-/* 🔹 Estilo para las portadas */
-.cover {
-    width: 100%;              /* Se ajusta al ancho de la tarjeta */
-    max-width: 200px;         /* Máximo tamaño para que no se vea gigante */
-    height: auto;             /* Mantiene proporción */
-    border-radius: 8px;       /* Bordes redondeados */
+    width: 55vw;          
+    max-width: 900px;
+    min-width: 300px;
+    height: auto;
     display: block;
-    margin: 0 auto 10px auto; /* Centrada con espacio abajo */
-    box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Sombra elegante */
+    margin: 0 auto;
+    padding: 1rem 0 1.5rem 0;
 }
 
+/* Ajustes responsivos */
+@media (max-width: 768px) {
+    .logo-horizontal {
+        width: 80vw;
+        max-width: 480px;
+        min-width: 240px;
+        padding: 1rem 0 1.2rem 0;
+    }
 
+    header {
+        padding: 2.5rem 1rem;
+        text-align: center;
+    }
 
-/* 🔹 Barra de búsqueda */
+    header p {
+        font-size: 1.2rem; 
+        font-weight: 500;
+        margin-top: 1.2rem;
+        letter-spacing: 0.5px;
+    }
+}
+
+/* Estilo para las portadas */
+.cover {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.35);
+}
+
+/* Barra de búsqueda */
 .buscador {
     display: flex;
     justify-content: center;
-    margin: 1.5rem 0;
-}
-.buscador input {
-    width: 50%;
-    padding: 0.8rem;
-    border: 1px solid #415a77; /* 🎨 Borde azul grisáceo */
-    border-radius: 8px;
-    background: #1b263b; /* 🎨 Fondo oscuro para input */
-    color: #e0e1dd; /* 🎨 Texto claro dentro del input */
+    margin: 2.5rem 0;
 }
 
-/* 🔹 Contenedor de libros */
+.buscador input {
+    width: 60%;
+    max-width: 600px;
+    padding: 1rem;
+    border: 1px solid #415a77;
+    border-radius: 10px;
+    background: #1b263b;
+    color: #e0e1dd;
+    font-size: 1rem;
+}
+
+/* Contenedor de libros */
 .contenedor-libros {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.5rem;
-    padding: 2rem;
+    grid-template-columns: repeat(3, minmax(350px, 1fr)); 
+    gap: 3.5rem; 
+    padding: 3.5rem 4rem;
+    justify-items: center;
 }
 
-/* 🔹 Tarjeta de libro */
-.libro {
-    background: #1b263b; /* 🎨 Azul intermedio para destacar sobre el fondo */
-    border-radius: 10px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.4); /* 🎨 Sombra más fuerte por el fondo oscuro */
-    text-align: center;
-    transition: transform 0.2s;
+/* Adaptación a pantallas medianas */
+@media (max-width: 1024px) {
+    .contenedor-libros {
+        grid-template-columns: repeat(2, minmax(300px, 1fr)); 
+    }
 }
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 650px) {
+    .contenedor-libros {
+        grid-template-columns: 1fr; 
+        padding: 2rem;
+    }
+}
+
+/* Tarjeta de libro */
+.libro {
+    background: #1b263b;
+    border-radius: 12px;
+    padding: 2.2rem 1.6rem;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.45);
+    text-align: center;
+    transition: transform 0.25s, box-shadow 0.25s;
+    width: 100%;
+    max-width: 350px; 
+}
+
 .libro:hover {
     transform: scale(1.05);
-}
-.libro h2 {
-    font-size: 1.2rem;
-    margin-bottom: 0.5rem;
-    color: #e0e1dd; /* 🎨 Texto claro */
-}
-.libro p {
-    font-size: 0.9rem;
-    color: #a9bcd0; /* 🎨 Gris azulado para subtítulos */
-}
-.libro a {
-    display: inline-block;
-    margin-top: 1rem;
-    padding: 0.6rem 1.2rem;
-    background: #007bff; /* 🎨 Azul brillante para resaltar botones */
-    color: white;
-    text-decoration: none;
-    border-radius: 6px;
-}
-.libro a:hover {
-    background: #0056b3; /* 🎨 Azul más oscuro en hover */
+    box-shadow: 0 8px 18px rgba(0,0,0,0.5);
 }
 
-/* 🔹 Pie de página */
+/* Título del libro */
+.libro h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+    color: #e0e1dd;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Autor del libro */
+.libro p {
+    font-size: 1.1rem;
+    color: #a9bcd0;
+    font-weight: 400;
+    margin-bottom: 0.8rem;
+}
+
+/* Botón de lectura */
+.libro a {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 0.9rem 1.8rem;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: background 0.25s, transform 0.2s;
+}
+
+.libro a:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Pie de página */
 footer {
     text-align: center;
-    padding: 1rem;
-    background: #1b263b; /* 🎨 Consistencia con encabezado */
-    color: #e0e1dd; /* 🎨 Texto claro */
-    font-size: 0.9rem;
+    padding: 2rem;
+    background: #1b263b;
+    color: #e0e1dd;
+    font-size: 1.2rem;
+    margin-top: 4rem;
+    letter-spacing: 0.3px;
+}
+
+/* Página de detalle del libro */
+.detalle-libro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+}
+
+.detalle-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  background: #1b263b;
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+  max-width: 900px;
+  padding: 2.5rem;
+  gap: 2.5rem;
+  color: #e0e1dd;
+}
+
+.detalle-portada {
+  width: 280px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.4);
+}
+
+.detalle-info {
+  flex: 1;
+  min-width: 250px;
+}
+
+.detalle-info h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.detalle-info .autor {
+  color: #a9bcd0;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+
+.detalle-info .descripcion {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+  color: #d6d8de;
+}
+
+.botones-detalle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.btn-primario, .btn-secundario {
+  text-decoration: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  transition: transform 0.25s, background 0.3s;
+}
+
+.btn-primario {
+  background: #007bff;
+  color: white;
+}
+
+.btn-primario:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: #e0e1dd;
+  border: 2px solid #e0e1dd;
+}
+
+.btn-secundario:hover {
+  background: #e0e1dd;
+  color: #0d1b2a;
+  transform: scale(1.05);
+}
+
+/* Móvil */
+@media (max-width: 768px) {
+  .detalle-contenedor {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  .detalle-portada {
+    width: 220px;
+  }
+
+  .detalle-info h2 {
+    font-size: 1.7rem;
+  }
+
+  .detalle-info .descripcion {
+    font-size: 1rem;
+  }
+}
+
+
+/* Botones de filtro */
+.filtros {
+    text-align: center;
+    margin: 2rem 0;
+    gap: 1rem;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-filtro {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-filtro:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
 }

@@ -7,45 +7,111 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- 🔹 ENCABEZADO -->
+    <!-- ENCABEZADO -->
     <header>
         <img src="img/logo.png" alt="Biblioteca Digital" class="logo-horizontal">
         <p>Conecta con el conocimiento.</p>
     </header>
 
-    <!-- 🔹 BARRA DE BÚSQUEDA -->
-    <section class="buscador">
-        <input type="text" placeholder="Buscar libro...">
+    <!-- BOTONES DE FILTRO -->
+    <section class="filtros">
+        <button class="btn-filtro" data-categoria="todos">Todos</button>
+        <button class="btn-filtro" data-categoria="sistemas">Sistemas Operativos</button>
+        <button class="btn-filtro" data-categoria="programacion">Lógica y Programación</button>
+        <button class="btn-filtro" data-categoria="bd">Bases de Datos</button>
+        <button class="btn-filtro" data-categoria="ia">IA</button>
     </section>
 
-    <!-- 🔹 CONTENEDOR DE LIBROS -->
+    <!-- CONTENEDOR DE LIBROS -->
     <main class="contenedor-libros">
-        <!-- 🔸 Cada tarjeta representa un libro -->
-        <div class="libro">
+        <div class="libro" data-categoria="sistemas">
             <img src="img/portadas/so.jpg" alt="Portada - Sistemas Operativos Modernos" class="cover">
             <h2>Sistemas Operativos Modernos</h2>
             <p>Andrew S. Tanenbaum</p>
-             <a href="libros/Sistemas Operativos Modernos - Andrew S. Tanenbaum - 3ra Edicion.pdf" target="_blank">📖 Leer</a>
+            <a href="libro.html?titulo=Sistemas%20Operativos%20Modernos&autor=Andrew%20S.%20Tanenbaum&portada=so.jpg&descripcion=Un%20clásico%20que%20explica%20a%20fondo%20el%20funcionamiento%20de%20los%20sistemas%20operativos%20modernos.&archivo=Sistemas%20Operativos%20Modernos%20-%20Andrew%20S.%20Tanenbaum%20-%203ra%20Edicion.pdf" class="btn-leer">📖 Leer</a>
         </div>
 
-        <div class="libro">
+        <div class="libro" data-categoria="programacion">
             <img src="img/portadas/python.png" alt="Portada - Python para Todos" class="cover">
             <h2>Python para Todos</h2>
             <p>Raúl González Duque</p>
-            <a href="libros/Python para Todos - Raúl González Duque.pdf" target="_blank">📖 Leer</a>
+            <a href="libro.html?titulo=Python%20para%20Todos&autor=Raúl%20González%20Duque&portada=python.png&descripcion=Una%20introducción%20amigable%20y%20completa%20para%20aprender%20Python%20desde%20cero.&archivo=Python%20para%20Todos%20-%20Raul%20Gonzalez%20Duque.pdf" class="btn-leer">📖 Leer</a>
         </div>
 
-        <div class="libro">
+        <div class="libro" data-categoria="bd">
             <img src="img/portadas/sql.jpg" alt="Portada - Aprendiendo SQL" class="cover">
             <h2>Aprendiendo SQL</h2>
             <p>Alan Beaulieu</p>
-            <a href="libros/Aprende SQL - Alan Beaulieu.pdf" target="_blank">📖 Leer</a>
+            <a href="libro.html?titulo=Aprendiendo%20SQL&autor=Alan%20Beaulieu&portada=sql.jpg&descripcion=Domina%20las%20consultas%20SQL%20con%20ejemplos%20claros%20y%20prácticos%20para%20bases%20de%20datos.&archivo=Aprende%20SQL%20-%20Alan%20Beaulieu.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="programacion">
+            <img src="img/portadas/codigo.jpg" alt="Portada - Código Limpio" class="cover">
+            <h2>Código Limpio</h2>
+            <p>Robert C. Martin</p>
+            <a href="libro.html?titulo=Código%20Limpio&autor=Robert%20C.%20Martin&portada=codigo.jpg&descripcion=Aprende%20buenas%20prácticas%20de%20programación%20para%20escribir%20código%20más%20limpio,%20eficiente%20y%20mantenible.&archivo=Codigo%20Limpio%20-%20Robert%20C.%20Martin.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="programacion">
+            <img src="img/portadas/java.jpg" alt="Portada - Aprende Java" class="cover">
+            <h2>Aprende a Programar con Java</h2>
+            <p>Alfonso Jimenez Marin y Francisco Manuel Perez Montes</p>
+            <a href="libro.html?titulo=Aprende%20a%20Programar%20con%20Java&autor=Alfonso%20Jimenez%20Marin%20y%20Francisco%20Manuel%20Perez%20Montes&portada=java.jpg&descripcion=Aprende%20a%20programar%20con%20Java%20desde%20cero,%20con%20ejemplos%20claros%20y%20prácticos.&archivo=Aprende%20a%20Programar%20con%20Java%20-%20Alfonso%20Jimenez%20y%20Francisco%20Perez.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="programacion,bd">
+            <img src="img/portadas/php.jpg" alt="Portada - Aprender PHP" class="cover">
+            <h2>Aprender PHP, MySQL y JavaScript</h2>
+            <p>Robin Nixon</p>
+            <a href="libro.html?titulo=Aprender%20PHP,%20MySQL%20y%20JavaScript&autor=Robin%20Nixon&portada=php.jpg&descripcion=Aprende%20PHP,%20MySQL%20y%20JavaScript%20de%20forma%20práctica%20y%20detallada.&archivo=Aprender%20PHP%20MYSQL%20JAVASCRIPT%20-%20Robin%20Nixon.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="programacion">
+            <img src="img/portadas/progra.jpg" alt="Portada - 200 Terminos" class="cover">
+            <h2>200 Términos de Programacion</h2>
+            <p>Brais Moure</p>
+            <a href="libro.html?titulo=200%20Terminos%20de%20Programacion&autor=Brais%20Moure&portada=progra.jpg&descripcion=200%20Terminos%20de%20Programacion%20para%20aprender%20conceptos%20clave.&archivo=200%20Terminos%20de%20Programacion%20-%20Brais%20Moure.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="ia">
+            <img src="img/portadas/promts.jpg" alt="Portada - 200 Promts" class="cover">
+            <h2>200 Promts Que Todo Programador Debe Conocer</h2>
+            <p>Brais Moure</p>
+            <a href="libro.html?titulo=200%20Promts%20Que%20Todo%20Programador%20Debe%20Conocer&autor=Brais%20Moure&portada=promts.jpg&descripcion=200%20Promts%20Que%20Todo%20Programador%20Debe%20Conocer.&archivo=200%20Promts%20Que%20Todo%20Programador%20Debe%20Conocer%20-%20Brais%20Moure.pdf" class="btn-leer">📖 Leer</a>
+        </div>
+
+        <div class="libro" data-categoria="programacion,bd">
+            <img src="img/portadas/fundamentos.jpg" alt="Portada - Fundamentos SQL" class="cover">
+            <h2>Fundamentos SQL</h2>
+            <p>Andy Oppel y Robert Sheldon</p>
+            <a href="libro.html?titulo=Fundamentos%20SQL&autor=Andy%20Oppel%20y%20Robert%20Sheldon&portada=fundamentos.jpg&descripcion=Fundamentos%20SQL%20para%20entender%20bases%20de%20datos.&archivo=Fundamentos%20SQL%20-%20Andy%20Oppel%20y%20Robert%20Sheldon.pdf" class="btn-leer">📖 Leer</a>
         </div>
     </main>
 
-    <!-- 🔹 PIE DE PÁGINA -->
+    <!-- PIE DE PÁGINA -->
     <footer>
-        <p>Proyecto - Sistemas Operativos | Desarrolaldo por: Jhosua Franco y Marvin Asencio.</p>
+        <p>Proyecto - Sistemas Operativos | Desarrollado por: Jhosua Franco y Marvin Asencio.</p>
     </footer>
+
+    <!-- SCRIPT PARA FILTRADO -->
+    <script>
+        const botones = document.querySelectorAll('.btn-filtro');
+        const libros = document.querySelectorAll('.libro');
+
+        botones.forEach(boton => {
+            boton.addEventListener('click', () => {
+                const categoria = boton.getAttribute('data-categoria');
+
+                libros.forEach(libro => {
+                    const categoriasLibro = libro.getAttribute('data-categoria').split(',');
+                    if(categoria === 'todos' || categoriasLibro.includes(categoria)) {
+                        libro.style.display = 'block';
+                    } else {
+                        libro.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>

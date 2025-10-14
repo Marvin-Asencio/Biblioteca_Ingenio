@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalles del Libro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ENCABEZADO -->
+  <header>
+    <img src="img/logo.png" alt="Biblioteca Digital" class="logo-horizontal">
+    <p>Conecta con el conocimiento.</p>
+  </header>
+
+  <!-- SECCIÓN DETALLE DEL LIBRO -->
+  <main class="detalle-libro">
+    <div class="detalle-contenedor">
+      <img id="portada" src="" alt="Portada del libro" class="detalle-portada">
+      <div class="detalle-info">
+        <h2 id="titulo"></h2>
+        <p class="autor" id="autor"></p>
+        <p class="descripcion" id="descripcion"></p>
+
+        <div class="botones-detalle">
+          <a id="btnLeer" href="#" target="_blank" class="btn-primario">📘 Leer libro completo</a>
+          <a href="index.html" class="btn-secundario">⬅️ Volver al inicio</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>Proyecto - Sistemas Operativos | Desarrollado por: Jhosua Franco y Marvin Asencio.</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const titulo = params.get('titulo');
+    const autor = params.get('autor');
+    const portada = params.get('portada');
+    const descripcion = params.get('descripcion');
+    const archivo = params.get('archivo');
+
+    // Asignar datos
+    document.getElementById('titulo').textContent = titulo;
+    document.getElementById('autor').textContent = 'Autor: ' + autor;
+    document.getElementById('descripcion').textContent = descripcion;
+    document.getElementById('portada').src = 'img/portadas/' + portada;
+    document.getElementById('btnLeer').href = 'libros/' + archivo;
+  </script>
+</body>
+</html>
